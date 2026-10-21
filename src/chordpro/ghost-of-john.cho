@@ -1,7 +1,18 @@
 {title: Ghost of John}
 {artist: Sue Schnitzer}
 
-Have you seen the ghost of John?
-Long white bones and the rest all gone.
-oo-oo-oo-oo-oo-oo-oo
-wouldn't it be chilly with no skin on!
+{start_of_abc: Ghost of John | width=480 staffwidth=1000}
+X: 1
+T: Ghost of John
+M: 4/4
+L: 1/4
+K: Em
+|"Em"E "Bm"D "Em"E B,|"Em"C "Bm"D "Em"E z|
+w: Have you seen the ghost of John?
+|"Em"G "Bm"F "Em"G B/2A/2|"Em"G "Bm"F "Em"E/2F/2G/2A/2|
+w: Long white bones and the rest all go-o-o-on
+|"Em"B "Bm"A "Em"B e/2d/2|"Em"B "Bm"A "Em"B2|
+w: oo-oo-oo-oo-oo-oo-oo-oo
+|"Em"B/4B/4z/2 "Bm"A/4A/4z/2 "Em"G/4G/4z/2 F/2z/2|"Em"E "Bm"D "Em"E z||
+w: Would-n't it be chil-ly with no skin on!
+{end_of_abc}
