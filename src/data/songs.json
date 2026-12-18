@@ -138,14 +138,6 @@
     "hasHtml": true
   },
   {
-    "slug": "artificial-tree",
-    "title": "Artificial Tree",
-    "instrumentation": "Full band",
-    "audio": "",
-    "notes": "",
-    "hasHtml": true
-  },
-  {
     "slug": "the-green-grass",
     "title": "The Green Grass Grew All Around",
     "instrumentation": "Full band",
@@ -258,17 +250,124 @@
     "hasHtml": true
   },
   {
+    "slug": "deck-the-halls",
+    "title": "Deck The Halls",
+    "instrumentation": "",
+    "audio": "",
+    "notes": "",
+    "tags": [
+      "christmas"
+    ],
+    "hasHtml": true
+  },
+  {
+    "slug": "jingle-bells",
+    "title": "Jingle Bells",
+    "instrumentation": "",
+    "audio": "",
+    "notes": "",
+    "tags": [
+      "christmas"
+    ],
+    "hasHtml": true
+  },
+  {
+    "slug": "silent-night-holy-night",
+    "title": "Silent Night, Holy Night",
+    "instrumentation": "",
+    "audio": "",
+    "notes": "",
+    "tags": [
+      "christmas"
+    ],
+    "hasHtml": true
+  },
+  {
+    "slug": "the-twelve-days-of-christmas",
+    "title": "The Twelve Days of Christmas",
+    "instrumentation": "",
+    "audio": "",
+    "notes": "",
+    "tags": [
+      "christmas"
+    ],
+    "hasHtml": true
+  },
+  {
+    "slug": "we-wish-you-a-merry-christmas",
+    "title": "We Wish You A Merry Christmas",
+    "instrumentation": "",
+    "audio": "",
+    "notes": "",
+    "tags": [
+      "christmas"
+    ],
+    "hasHtml": true
+  },
+  {
+    "slug": "frosty-the-snowman",
+    "title": "Frosty the Snowman",
+    "instrumentation": "",
+    "audio": "",
+    "notes": "",
+    "tags": [
+      "christmas"
+    ],
+    "hasHtml": true
+  },
+  {
+    "slug": "rudolph-the-red-nosed-reindeer",
+    "title": "Rudolph The Red-Nosed Reindeer",
+    "instrumentation": "",
+    "audio": "",
+    "notes": "",
+    "tags": [
+      "christmas"
+    ],
+    "hasHtml": true
+  },
+  {
+    "slug": "let-it-snow",
+    "title": "Let it Snow!",
+    "instrumentation": "",
+    "audio": "",
+    "notes": "",
+    "tags": [
+      "christmas"
+    ],
+    "hasHtml": true
+  },
+  {
+    "slug": "artificial-tree",
+    "title": "Artificial Tree",
+    "instrumentation": "Full band",
+    "audio": "",
+    "notes": "",
+    "tags": [
+      "christmas"
+    ],
+    "hasHtml": true
+  },
+  {
     "slug": "the-blob",
     "title": "The Blob (The Five Blobs)",
     "instrumentation": "",
     "audio": "",
     "notes": "",
-    "tags": ["halloween"],
+    "tags": [
+      "halloween"
+    ],
     "prerendered": true,
     "hasHtml": false,
-    "keys": ["concert", "eb"],
+    "keys": [
+      "concert",
+      "eb"
+    ],
     "alternates": [
-      { "label": "Rhythm only", "file": "the-blob-rhythm.pdf" }
+      {
+        "label": "Rhythm only",
+        "file": "the-blob-rhythm.pdf"
+      }
     ]
   },
   {
@@ -277,7 +376,10 @@
     "instrumentation": "",
     "audio": "",
     "notes": "",
-    "tags": ["halloween", "transpose"],
+    "tags": [
+      "halloween",
+      "transpose"
+    ],
     "hasHtml": true
   },
   {
@@ -286,7 +388,10 @@
     "instrumentation": "",
     "audio": "",
     "notes": "",
-    "tags": ["halloween", "transpose"],
+    "tags": [
+      "halloween",
+      "transpose"
+    ],
     "hasHtml": true
   },
   {
@@ -295,7 +400,9 @@
     "instrumentation": "",
     "audio": "",
     "notes": "",
-    "tags": ["halloween"],
+    "tags": [
+      "halloween"
+    ],
     "prerendered": true,
     "hasHtml": false
   },
@@ -305,7 +412,10 @@
     "instrumentation": "",
     "audio": "",
     "notes": "No chords yet, coming soon",
-    "tags": ["halloween", "transpose"],
+    "tags": [
+      "halloween",
+      "transpose"
+    ],
     "hasHtml": true
   },
   {
@@ -314,7 +424,10 @@
     "instrumentation": "",
     "audio": "",
     "notes": "",
-    "tags": ["halloween", "transpose"],
+    "tags": [
+      "halloween",
+      "transpose"
+    ],
     "hasHtml": true
   },
   {
@@ -323,10 +436,15 @@
     "instrumentation": "",
     "audio": "",
     "notes": "",
-    "tags": ["halloween"],
+    "tags": [
+      "halloween"
+    ],
     "prerendered": true,
     "hasHtml": false,
-    "keys": ["concert", "bb"]
+    "keys": [
+      "concert",
+      "bb"
+    ]
   },
   {
     "slug": "addams-family",
@@ -334,7 +452,10 @@
     "instrumentation": "",
     "audio": "",
     "notes": "",
-    "tags": ["halloween", "transpose"],
+    "tags": [
+      "halloween",
+      "transpose"
+    ],
     "hasHtml": true
   },
   {
@@ -343,7 +464,10 @@
     "instrumentation": "",
     "audio": "",
     "notes": "",
-    "tags": ["halloween", "transpose"],
+    "tags": [
+      "halloween",
+      "transpose"
+    ],
     "hasHtml": true
   },
   {
@@ -352,7 +476,10 @@
     "instrumentation": "",
     "audio": "",
     "notes": "",
-    "tags": ["halloween", "transpose"],
+    "tags": [
+      "halloween",
+      "transpose"
+    ],
     "hasHtml": true
   },
   {
@@ -361,7 +488,10 @@
     "instrumentation": "",
     "audio": "",
     "notes": "",
-    "tags": ["halloween", "transpose"],
+    "tags": [
+      "halloween",
+      "transpose"
+    ],
     "hasHtml": true
   },
   {
@@ -370,7 +500,10 @@
     "instrumentation": "",
     "audio": "",
     "notes": "",
-    "tags": ["halloween", "transpose"],
+    "tags": [
+      "halloween",
+      "transpose"
+    ],
     "hasHtml": true
   },
   {
@@ -378,7 +511,10 @@
     "title": "Zombie Jamboree (Back To Back) (Harry Belafonte)",
     "instrumentation": "",
     "audio": "",
-    "tags": ["halloween", "transpose"],
+    "tags": [
+      "halloween",
+      "transpose"
+    ],
     "hasHtml": true
   }
 ]

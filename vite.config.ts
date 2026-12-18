@@ -29,6 +29,9 @@ const input = {
   halloween: resolve(__dirname, 'halloween.html'),
   halloweenHorns: resolve(__dirname, 'halloween-horns.html'),
   printableSongList: resolve(__dirname, 'printable-song-list.html'),
+  singAlong: resolve(__dirname, 'sing-along.html'),
+  christmas: resolve(__dirname, 'christmas.html'),
+  singAlongChristmas: resolve(__dirname, 'sing-along-christmas.html'),
   ...Object.fromEntries(
     songHTMLs.map(({ subdir, file }) => {
       const name = file.replace(/\.html$/, '')
